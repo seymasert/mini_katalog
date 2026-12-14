@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Kablosuz Kulaklık Pro",
+    "category": "Ses",
+    "price": 1899.90,
+    "rating": 4.7,
+    "stock": 24,
+    "image": "assets/images/kulaklik.png",
+    "description": "Aktif gürültü engelleme, 40 saat pil ömrü ve hızlı şarj desteğiyle gün boyu kesintisiz müzik keyfi. Katlanabilir tasarımı sayesinde çantanızda yer kaplamaz."
+  },
+  {
+    "id": 2,
+    "name": "Akıllı Saat S5",
+    "category": "Giyilebilir",
+    "price": 3499.00,
+    "rating": 4.5,
+    "stock": 12,
+    "image": "assets/images/akilli_saat.png",
+    "description": "Nabız, uyku ve adım takibi; 100'den fazla spor modu ve suya dayanıklı gövde. Bildirimlerinizi bileğinizden takip edin."
+  },
+  {
+    "id": 3,
+    "name": "Nova X Akıllı Telefon",
+    "category": "Telefon",
+    "price": 18999.00,
+    "rating": 4.8,
+    "stock": 8,
+    "image": "assets/images/telefon.png",
+    "description": "6.5 inç AMOLED ekran, 128 GB depolama ve 50 MP ana kamera. Gün boyu dayanan 5000 mAh batarya ile her an bağlantıda kalın."
+  },
+  {
+    "id": 4,
+    "name": "UltraBook 14",
+    "category": "Bilgisayar",
+    "price": 32999.00,
+    "rating": 4.6,
+    "stock": 5,
+    "image": "assets/images/laptop.png",
+    "description": "1.2 kg ağırlığında, 16 GB RAM ve 512 GB SSD'ye sahip ince ve hafif dizüstü bilgisayar. Yazılım geliştirme ve ofis işleri için ideal."
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Hoparlör Mini",
+    "category": "Ses",
+    "price": 899.50,
+    "rating": 4.3,
+    "stock": 40,
+    "image": "assets/images/hoparlor.png",
+    "description": "Kompakt boyutuna rağmen güçlü bas. IPX7 suya dayanıklılık ve 12 saat çalma süresi ile kamp ve plaj için mükemmel."
+  },
+  {
+    "id": 6,
+    "name": "Mekanik Klavye K87",
+    "category": "Aksesuar",
+    "price": 1549.00,
+    "rating": 4.4,
+    "stock": 18,
+    "image": "assets/images/klavye.png",
+    "description": "Türkçe Q düzen, RGB aydınlatmalı ve değiştirilebilir tuş anahtarlı mekanik klavye. Hem oyun hem kodlama için."
+  },
+  {
+    "id": 7,
+    "name": "Aynasız Fotoğraf Makinesi",
+    "category": "Kamera",
+    "price": 24750.00,
+    "rating": 4.9,
+    "stock": 3,
+    "image": "assets/images/kamera.png",
+    "description": "24 MP sensör, 4K video kaydı ve hızlı otomatik odak. Yeni başlayanlar ve içerik üreticileri için güçlü bir başlangıç."
+  },
+  {
+    "id": 8,
+    "name": "Ergonomik Kablosuz Mouse",
+    "category": "Aksesuar",
+    "price": 649.90,
+    "rating": 4.2,
+    "stock": 55,
+    "image": "assets/images/mouse.png",
+    "description": "Sessiz tıklama, ayarlanabilir DPI ve tek pille 18 aya kadar kullanım. Bilek dostu ergonomik tasarım."
+  }
+]
